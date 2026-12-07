@@ -157,7 +157,7 @@
       "author": "UniClipboard 官方",
       "official": true,
       "category": "sync",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "通过坚果云、Nextcloud、Alist 等标准 WebDAV 目录双向同步文本与图片，兼容 SyncClipboard 协议。",
       "description": "使用外部渠道与对象存储模式，通过任意标准 WebDAV 目录双向同步剪贴板文本与 PNG 图片（单条上限 16 MiB）。支持 SyncClipboard v3/v2 文档布局、HTTP/2 持久连接、延迟目录创建、活跃期 500ms 自适应轮询及 429 限流退避；支持热启动与多实例配置。",
       "highlights": [
@@ -173,7 +173,7 @@
       "privacy": "仅在渠道启用且完成配置后与你指定的 WebDAV 服务器通信；默认强制 HTTPS（仅回环测试允许 HTTP），密码以只写密钥存储，不写入日志。",
       "zero_config": false,
       "repository": "https://github.com/UniClipboard/unic-plugin-webdav",
-      "ref": "a00b31f7702901dfac6bfc3715a34cccf408096d",
+      "ref": "13a3f297b1b4cb0071065ce7840b50e295d8d2a7",
       "build_fallback": true,
       "capabilities": [
         "sync_backend"
