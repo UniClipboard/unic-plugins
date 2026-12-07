@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-07",
   "plugins": [
     {
       "id": "unic.security",
@@ -146,6 +146,35 @@
       "repository": "https://github.com/mkdir700/unic-plugin-wxime",
       "ref": "c5eebc1d948cfcbeebaad495e284386ac1772d5a",
       "build_fallback": false,
+      "capabilities": [
+        "sync_backend"
+      ]
+    },
+    {
+      "id": "unic.webdav",
+      "icon": "globe",
+      "name": "WebDAV 同步",
+      "author": "UniClipboard 官方",
+      "official": true,
+      "category": "sync",
+      "version": "0.1.0",
+      "summary": "通过坚果云、Nextcloud、Alist 等标准 WebDAV 目录双向同步文本与图片，兼容 SyncClipboard 协议。",
+      "description": "使用外部渠道与对象存储模式，通过任意标准 WebDAV 目录双向同步剪贴板文本与 PNG 图片（单条上限 16 MiB）。支持 SyncClipboard v3/v2 文档布局、HTTP/2 持久连接、延迟目录创建、活跃期 500ms 自适应轮询及 429 限流退避；支持热启动与多实例配置。",
+      "highlights": [
+        "兼容坚果云、Nextcloud、Alist 与 SyncClipboard WebDAV 目录格式",
+        "支持文本与 PNG 图片双向同步（单张图片文件自动投影）",
+        "活跃期 500ms 自适应轮询 + HTTP/2 长连接，提供 6 平台预编译包"
+      ],
+      "how_to": [
+        "在插件市场安装并启动「WebDAV 同步」",
+        "在插件设置中填写 WebDAV 目录 URL（如 https://dav.jianguoyun.com/dav/clipboard）、用户名与密码",
+        "运行 unic device channel-add unic.webdav webdav（或在设备页添加渠道）即可双向同步"
+      ],
+      "privacy": "仅在渠道启用且完成配置后与你指定的 WebDAV 服务器通信；默认强制 HTTPS（仅回环测试允许 HTTP），密码以只写密钥存储，不写入日志。",
+      "zero_config": false,
+      "repository": "https://github.com/UniClipboard/unic-plugin-webdav",
+      "ref": "63dc808bd596990b29cf8ef18e3ecfe637e91967",
+      "build_fallback": true,
       "capabilities": [
         "sync_backend"
       ]
