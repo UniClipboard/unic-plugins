@@ -8,6 +8,7 @@ Each entry pins a public plugin repository and immutable commit. UniClipboard ve
 
 - `registry.json`: top-level `{ "version": 1, "updated_at": "YYYY-MM-DD", "plugins": [...] }`.
 - Categories: `share`, `text`, `organize`, `sync`.
+- An entry may include `i18n` with language-tagged overrides for `name`, `author`, `summary`, `description`, `highlights`, `how_to`, and `privacy`. Keep the untagged fields as the default text. An array override must have the same item count as its default. The Desktop selects the full language tag, then its primary language, then the default for each field.
 - Desktop fetches `https://raw.githubusercontent.com/UniClipboard/unic-plugins/main/registry.json`, caches validated entries locally, and falls back cleanly when offline.
 
 ## Official Mirror (`plugins.uniclipboard.app`)
