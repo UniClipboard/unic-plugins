@@ -1,12 +1,99 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "plugins": [
     {
       "id": "unic.security",
       "icon": "shield",
       "name": "敏感内容拦截",
       "author": "UniClipboard 官方",
+      "i18n": {
+        "en": {
+          "name": "Sensitive Content Guard",
+          "author": "UniClipboard Official",
+          "summary": "Detects secrets, password manager content, and sensitive files. Blocks them from history and sync.",
+          "description": "Local sensitive content protection. By default, it detects private keys, common cloud, AI, and GitHub tokens, JWTs, database connection strings containing passwords, password and key pairs, password manager source apps, and sensitive filenames. It prevents matching content from entering local history or syncing to other devices. You can switch to local-only or automatic expiry and customize app and text rules.",
+          "highlights": [
+            "Blocks sensitive content from history and sync by default",
+            "Detects private keys, API keys, password manager apps, and sensitive filenames",
+            "Supports custom patterns, keywords, allowed apps, and local-only expiry"
+          ],
+          "how_to": [
+            "Install and enable Sensitive Content Guard from the Plugin Marketplace, then restart the service",
+            "Sensitive content is blocked from history and device sync by default",
+            "Adjust the mode, rule switches, or custom rules in Settings > Plugins > Sensitive Content Guard"
+          ],
+          "privacy": "Detection runs locally with no network access. Clipboard text, secret values, and filenames are never written to logs, errors, or notifications."
+        },
+        "ja": {
+          "name": "機密コンテンツ保護",
+          "author": "UniClipboard 公式",
+          "summary": "秘密情報、パスワード管理アプリの内容、機密ファイルを検出し、履歴への保存と同期を防ぎます。",
+          "description": "ローカルで動作する機密コンテンツ保護プラグインです。秘密鍵、クラウド・AI・GitHub のトークン、JWT、パスワードを含む接続文字列、パスワード管理アプリ、機密ファイル名を既定で検出します。検出した内容は履歴と同期から除外します。ローカルのみの保持、自動期限切れ、アプリやテキストの規則も設定できます。",
+          "highlights": [
+            "既定で機密コンテンツの保存と同期を防止",
+            "秘密鍵、API キー、パスワード管理アプリ、機密ファイル名に対応",
+            "独自のパターン、キーワード、許可するアプリ、ローカルでの期限切れを設定可能"
+          ],
+          "how_to": [
+            "プラグインマーケットで「機密コンテンツ保護」をインストールして有効にし、サービスを再起動",
+            "既定では機密コンテンツを履歴に保存せず、他の端末にも同期しません",
+            "「設定 > プラグイン > 機密コンテンツ保護」でモードや規則を調整"
+          ],
+          "privacy": "検出は完全にローカルで行い、ネットワークには接続しません。クリップボードの本文、秘密情報、ファイル名をログや通知に記録しません。"
+        },
+        "pt-BR": {
+          "name": "Proteção de conteúdo sensível",
+          "author": "UniClipboard Oficial",
+          "summary": "Detecta segredos, conteúdo de gerenciadores de senhas e arquivos sensíveis. Impede o histórico e a sincronização.",
+          "description": "Proteção local para conteúdo sensível. Por padrão, detecta chaves privadas, tokens de nuvem, IA e GitHub, JWTs, conexões com senha, aplicativos gerenciadores de senhas e nomes de arquivos sensíveis. O conteúdo detectado não entra no histórico nem é sincronizado. Você pode escolher retenção apenas local, expiração automática e regras personalizadas para aplicativos e texto.",
+          "highlights": [
+            "Impede por padrão o histórico e a sincronização de conteúdo sensível",
+            "Detecta chaves privadas, chaves de API, gerenciadores de senhas e arquivos sensíveis",
+            "Permite padrões e palavras-chave, aplicativos autorizados e expiração local"
+          ],
+          "how_to": [
+            "Instale e ative Proteção de conteúdo sensível no Marketplace e reinicie o serviço",
+            "Por padrão, conteúdo sensível não entra no histórico nem é sincronizado",
+            "Ajuste o modo e as regras em Configurações > Plugins > Proteção de conteúdo sensível"
+          ],
+          "privacy": "A detecção ocorre apenas no dispositivo, sem acesso à rede. Texto da área de transferência, segredos e nomes de arquivos não são registrados em logs, erros ou notificações."
+        },
+        "ru": {
+          "name": "Защита конфиденциальных данных",
+          "author": "Официальный плагин UniClipboard",
+          "summary": "Обнаруживает секреты, данные менеджеров паролей и конфиденциальные файлы. Блокирует сохранение и синхронизацию.",
+          "description": "Локальная защита конфиденциальных данных. По умолчанию обнаруживает закрытые ключи, токены облачных сервисов, ИИ и GitHub, JWT, строки подключения с паролями, приложения менеджеров паролей и имена конфиденциальных файлов. Найденные данные не попадают в историю и не синхронизируются. Можно включить хранение только на этом устройстве, автоматическое удаление и собственные правила.",
+          "highlights": [
+            "По умолчанию блокирует сохранение и синхронизацию секретов",
+            "Находит закрытые ключи, ключи API и данные менеджеров паролей",
+            "Поддерживает шаблоны, слова, разрешённые приложения и удаление"
+          ],
+          "how_to": [
+            "Установите и включите Защиту конфиденциальных данных в магазине плагинов, затем перезапустите службу",
+            "По умолчанию конфиденциальные данные не сохраняются и не синхронизируются",
+            "Настройте режим и правила в Настройки > Плагины > Защита конфиденциальных данных"
+          ],
+          "privacy": "Проверка выполняется только на устройстве и не использует сеть. Текст буфера обмена, секреты и имена файлов не записываются в журналы, ошибки и уведомления."
+        },
+        "de": {
+          "name": "Schutz sensibler Inhalte",
+          "author": "UniClipboard (offiziell)",
+          "summary": "Erkennt Geheimnisse, Inhalte aus Passwortmanagern und sensible Dateien. Verhindert Speicherung und Synchronisierung.",
+          "description": "Dieses Plugin schützt sensible Inhalte lokal. Es erkennt standardmäßig private Schlüssel, gängige Cloud-, KI- und GitHub-Token, JWTs, Verbindungszeichenfolgen mit Passwörtern, Passwortmanager-Apps und sensible Dateinamen. Erkannte Inhalte gelangen weder in den lokalen Verlauf noch auf andere Geräte. Sie können stattdessen eine rein lokale Speicherung oder ein automatisches Ablaufdatum wählen und Regeln für Apps und Text anpassen.",
+          "highlights": [
+            "Blockiert sensible Inhalte standardmäßig in Verlauf und Synchronisierung",
+            "Erkennt private Schlüssel, API-Schlüssel, Passwortmanager und sensible Dateinamen",
+            "Eigene Muster, Schlüsselwörter, erlaubte Apps und lokale Ablaufzeit"
+          ],
+          "how_to": [
+            "Installieren und aktivieren Sie Schutz sensibler Inhalte im Plugin-Marktplatz. Starten Sie dann den Dienst neu.",
+            "Sensible Inhalte werden standardmäßig weder gespeichert noch synchronisiert.",
+            "Passen Sie Modus und Regeln unter Einstellungen > Plugins > Schutz sensibler Inhalte an."
+          ],
+          "privacy": "Die Prüfung erfolgt vollständig lokal und greift nicht auf das Netzwerk zu. Zwischenablageinhalte, Geheimnisse und Dateinamen werden nie in Protokollen, Fehlermeldungen oder Benachrichtigungen gespeichert."
+        }
+      },
       "official": true,
       "category": "organize",
       "version": "0.1.0",
@@ -36,6 +123,93 @@
       "icon": "link",
       "name": "文叔叔临时分享",
       "author": "UniClipboard 官方",
+      "i18n": {
+        "en": {
+          "name": "Wenshushu Temporary Share",
+          "author": "UniClipboard Official",
+          "summary": "Creates a temporary download link for selected text, images, or files, valid for about 24 hours.",
+          "description": "No account or setup is required. Select text, an image, or files in clipboard history and run the share action. The plugin uploads the selected content to Wenshushu and adds the public download link as a new history item.",
+          "highlights": [
+            "Ready to use without configuration",
+            "Supports text, images, and files (not folders)",
+            "Links expire after about 24 hours"
+          ],
+          "how_to": [
+            "Select a text, image, or file item in clipboard history",
+            "Open Actions from the context menu or toolbar and select Share via Wenshushu",
+            "After upload, a public download link is added; the original item stays unchanged"
+          ],
+          "privacy": "The selected item is uploaded only when you run the share action. Installing or enabling the plugin does not upload clipboard content."
+        },
+        "ja": {
+          "name": "文叔叔で一時共有",
+          "author": "UniClipboard 公式",
+          "summary": "選択したテキスト、画像、ファイル用に約24時間有効な一時ダウンロードリンクを作成します。",
+          "description": "アカウントも設定も不要です。クリップボード履歴でテキスト、画像、ファイルを選択して共有アクションを実行します。選択した内容を文叔叔にアップロードし、公開ダウンロードリンクを新しい履歴項目として追加します。",
+          "highlights": [
+            "設定なしですぐに利用可能",
+            "テキスト、画像、ファイルに対応（フォルダーは対象外）",
+            "リンクは約24時間で期限切れ"
+          ],
+          "how_to": [
+            "クリップボード履歴でテキスト、画像、ファイルを選択",
+            "コンテキストメニューまたはツールバーの「アクション」から「文叔叔で共有」を選択",
+            "アップロード後に公開リンクが追加され、元の項目はそのまま残ります"
+          ],
+          "privacy": "共有アクションを実行したときだけ選択項目をアップロードします。インストールや有効化だけではアップロードしません。"
+        },
+        "pt-BR": {
+          "name": "Compartilhamento temporário Wenshushu",
+          "author": "UniClipboard Oficial",
+          "summary": "Cria um link temporário para baixar texto, imagens ou arquivos selecionados, válido por cerca de 24 horas.",
+          "description": "Não exige conta nem configuração. Selecione texto, imagem ou arquivos no histórico e execute a ação de compartilhamento. O plugin envia o conteúdo ao Wenshushu e adiciona o link público como novo item do histórico.",
+          "highlights": [
+            "Pronto para uso sem configuração",
+            "Aceita texto, imagens e arquivos (não pastas)",
+            "Links expiram em cerca de 24 horas"
+          ],
+          "how_to": [
+            "Selecione um item de texto, imagem ou arquivo no histórico",
+            "Abra Ações no menu de contexto ou na barra de ferramentas e escolha Compartilhar via Wenshushu",
+            "Após o envio, o link público é adicionado; o item original não muda"
+          ],
+          "privacy": "O item selecionado só é enviado quando você executa a ação de compartilhamento. Instalar ou ativar o plugin não envia o conteúdo."
+        },
+        "ru": {
+          "name": "Временный обмен через Wenshushu",
+          "author": "Официальный плагин UniClipboard",
+          "summary": "Создаёт временную ссылку для выбранного текста, изображения или файла. Ссылка действует около 24 часов.",
+          "description": "Учётная запись и настройка не нужны. Выберите текст, изображение или файлы в истории буфера обмена и запустите действие обмена. Плагин загрузит данные в Wenshushu и добавит публичную ссылку в историю.",
+          "highlights": [
+            "Работает без настройки",
+            "Поддерживает текст, изображения и файлы (кроме папок)",
+            "Ссылки действуют около 24 часов"
+          ],
+          "how_to": [
+            "Выберите текст, изображение или файл в истории буфера обмена",
+            "Откройте Действия в контекстном меню или на панели и выберите Обмен через Wenshushu",
+            "После загрузки появится публичная ссылка; исходный элемент не изменится"
+          ],
+          "privacy": "Данные загружаются только после запуска действия обмена. Установка или включение плагина не загружает содержимое буфера обмена."
+        },
+        "de": {
+          "name": "Temporäres Teilen mit Wenshushu",
+          "author": "UniClipboard (offiziell)",
+          "summary": "Erstellt für ausgewählten Text, Bilder oder Dateien einen temporären Downloadlink, der etwa 24 Stunden gültig ist.",
+          "description": "Ein Konto oder eine Einrichtung ist nicht nötig. Wählen Sie Text, ein Bild oder Dateien im Zwischenablageverlauf aus und starten Sie die Teilen-Aktion. Das Plugin lädt die Auswahl zu Wenshushu hoch und fügt den öffentlichen Downloadlink als neuen Verlaufseintrag hinzu.",
+          "highlights": [
+            "Sofort ohne Einrichtung nutzbar",
+            "Unterstützt Text, Bilder und Dateien (keine Ordner)",
+            "Links laufen nach etwa 24 Stunden ab"
+          ],
+          "how_to": [
+            "Wählen Sie im Zwischenablageverlauf einen Text-, Bild- oder Dateieintrag aus.",
+            "Öffnen Sie Aktionen im Kontextmenü oder in der Symbolleiste und wählen Sie Wenshushu.",
+            "Nach dem Hochladen erscheint ein öffentlicher Link. Der ursprüngliche Eintrag bleibt erhalten."
+          ],
+          "privacy": "Der ausgewählte Eintrag wird nur hochgeladen, wenn Sie die Teilen-Aktion starten. Installation und Aktivierung allein laden keine Zwischenablageinhalte hoch."
+        }
+      },
       "official": true,
       "category": "share",
       "version": "0.1.1",
@@ -65,6 +239,93 @@
       "icon": "lock",
       "name": "Wormhole 临时分享",
       "author": "UniClipboard 官方",
+      "i18n": {
+        "en": {
+          "name": "Wormhole Temporary Share",
+          "author": "UniClipboard Official",
+          "summary": "Creates an end-to-end encrypted temporary download link for selected text, images, or files.",
+          "description": "No account or setup is required. Select an item in clipboard history and run the share action. After upload, the link is saved as a new history item.",
+          "highlights": [
+            "End-to-end encryption",
+            "Supports text, images, and multiple files",
+            "Links expire after about 24 hours"
+          ],
+          "how_to": [
+            "Select a text, image, or file item in clipboard history",
+            "Open Actions and select Share via Wormhole",
+            "Send the download link to the recipient"
+          ],
+          "privacy": "Encrypted content is uploaded only when you run the action. The decryption key is in the link fragment. Anyone with the full link can download and decrypt the content."
+        },
+        "ja": {
+          "name": "Wormhole で一時共有",
+          "author": "UniClipboard 公式",
+          "summary": "選択したテキスト、画像、ファイル用にエンドツーエンド暗号化された一時ダウンロードリンクを作成します。",
+          "description": "アカウントも設定も不要です。クリップボード履歴で項目を選択して共有アクションを実行します。アップロード後、リンクが新しい履歴項目として保存されます。",
+          "highlights": [
+            "エンドツーエンド暗号化",
+            "テキスト、画像、複数のファイルに対応",
+            "リンクは約24時間で期限切れ"
+          ],
+          "how_to": [
+            "クリップボード履歴でテキスト、画像、ファイルを選択",
+            "「アクション」から「Wormhole で共有」を選択",
+            "ダウンロードリンクを受信者に送信"
+          ],
+          "privacy": "アクションを実行したときだけ暗号化した内容をアップロードします。復号鍵はリンクのフラグメントに含まれます。完全なリンクを持つ人はダウンロードして復号できます。"
+        },
+        "pt-BR": {
+          "name": "Compartilhamento temporário Wormhole",
+          "author": "UniClipboard Oficial",
+          "summary": "Cria um link temporário com criptografia de ponta a ponta para texto, imagens ou arquivos selecionados.",
+          "description": "Não exige conta nem configuração. Selecione um item no histórico e execute a ação de compartilhamento. Após o envio, o link é salvo como novo item do histórico.",
+          "highlights": [
+            "Criptografia de ponta a ponta",
+            "Aceita texto, imagens e vários arquivos",
+            "Links expiram em cerca de 24 horas"
+          ],
+          "how_to": [
+            "Selecione um item de texto, imagem ou arquivo no histórico",
+            "Abra Ações e escolha Compartilhar via Wormhole",
+            "Envie o link de download ao destinatário"
+          ],
+          "privacy": "O conteúdo criptografado só é enviado quando você executa a ação. A chave de descriptografia está no fragmento do link. Qualquer pessoa com o link completo pode baixar e descriptografar o conteúdo."
+        },
+        "ru": {
+          "name": "Временный обмен через Wormhole",
+          "author": "Официальный плагин UniClipboard",
+          "summary": "Создаёт временную ссылку с сквозным шифрованием для выбранного текста, изображений или файлов.",
+          "description": "Учётная запись и настройка не нужны. Выберите элемент в истории буфера обмена и запустите действие обмена. После загрузки ссылка появится как новый элемент истории.",
+          "highlights": [
+            "Сквозное шифрование",
+            "Поддерживает текст, изображения и несколько файлов",
+            "Ссылки действуют около 24 часов"
+          ],
+          "how_to": [
+            "Выберите текст, изображение или файл в истории буфера обмена",
+            "Откройте Действия и выберите Обмен через Wormhole",
+            "Отправьте ссылку получателю"
+          ],
+          "privacy": "Зашифрованные данные загружаются только после запуска действия. Ключ расшифровки находится во фрагменте ссылки. Любой обладатель полной ссылки может скачать и расшифровать данные."
+        },
+        "de": {
+          "name": "Temporäres Teilen mit Wormhole",
+          "author": "UniClipboard (offiziell)",
+          "summary": "Erstellt einen Ende-zu-Ende-verschlüsselten temporären Downloadlink für ausgewählten Text, Bilder oder Dateien.",
+          "description": "Ein Konto oder eine Einrichtung ist nicht nötig. Wählen Sie einen Eintrag im Zwischenablageverlauf aus und starten Sie die Teilen-Aktion. Nach dem Hochladen wird der Link als neuer Verlaufseintrag gespeichert.",
+          "highlights": [
+            "Ende-zu-Ende-Verschlüsselung",
+            "Unterstützt Text, Bilder und mehrere Dateien",
+            "Links laufen nach etwa 24 Stunden ab"
+          ],
+          "how_to": [
+            "Wählen Sie im Zwischenablageverlauf einen Text-, Bild- oder Dateieintrag aus.",
+            "Öffnen Sie Aktionen und wählen Sie Wormhole.",
+            "Senden Sie den Downloadlink an die empfangende Person."
+          ],
+          "privacy": "Verschlüsselte Inhalte werden nur hochgeladen, wenn Sie die Aktion starten. Der Entschlüsselungsschlüssel steht im Fragment des Links. Wer den vollständigen Link besitzt, kann die Inhalte herunterladen und entschlüsseln."
+        }
+      },
       "official": true,
       "category": "share",
       "version": "0.1.0",
@@ -94,6 +355,93 @@
       "icon": "devices",
       "name": "SyncClipboard 同步",
       "author": "UniClipboard 官方",
+      "i18n": {
+        "en": {
+          "name": "SyncClipboard Sync",
+          "author": "UniClipboard Official",
+          "summary": "Synchronizes text and images in both directions through a SyncClipboard client. Requires a UniClipboard v2 host with external channel authorization.",
+          "description": "Provides text and image sync for compatible clients, with a 2 MiB limit per item. This is a preview release. The host must support channel authorization and registration. Verified with host commit 87afcda15; public builds require a later host update.",
+          "highlights": [
+            "Independent sync plugin",
+            "Separate channel credentials for each client",
+            "Prebuilt packages for macOS, Linux, and Windows"
+          ],
+          "how_to": [
+            "Install the plugin on a compatible host",
+            "Follow the plugin repository instructions to set a key, enable the plugin, and restart the service",
+            "Register a channel for each client. Use an HTTPS reverse proxy address for access from other devices"
+          ],
+          "privacy": "Channel credentials control what each client can access. The listener binds only to a loopback address. Access from other devices uses an HTTPS reverse proxy that you configure."
+        },
+        "ja": {
+          "name": "SyncClipboard 同期",
+          "author": "UniClipboard 公式",
+          "summary": "SyncClipboard クライアントでテキストと画像を双方向に同期します。外部チャネルの認可に対応する UniClipboard v2 ホストが必要です。",
+          "description": "対応クライアント向けにテキストと画像を同期します。1項目の上限は 2 MiB です。これはプレビュー版です。ホストはチャネルの認可と登録に対応する必要があります。ホストのコミット 87afcda15 で確認済みです。公開版の利用者はホストの更新をお待ちください。",
+          "highlights": [
+            "独立した同期プラグイン",
+            "クライアントごとに独立したチャネル認証情報",
+            "macOS、Linux、Windows 用のビルド済みパッケージ"
+          ],
+          "how_to": [
+            "対応するホストにプラグインをインストール",
+            "プラグインのリポジトリの説明に従って鍵を設定し、有効化してサービスを再起動",
+            "クライアントごとにチャネルを登録。端末間の接続には HTTPS リバースプロキシを使用"
+          ],
+          "privacy": "チャネル認証情報によってクライアントのアクセス範囲が決まります。リスナーはループバックアドレスにのみバインドします。端末間のアクセスには設定した HTTPS リバースプロキシを使用します。"
+        },
+        "pt-BR": {
+          "name": "Sincronização SyncClipboard",
+          "author": "UniClipboard Oficial",
+          "summary": "Sincroniza texto e imagens nos dois sentidos pelo cliente SyncClipboard. Requer um host UniClipboard v2 com autorização de canais externos.",
+          "description": "Oferece sincronização de texto e imagem a clientes compatíveis, com limite de 2 MiB por item. Esta é uma versão prévia. O host precisa autorizar e registrar canais. Verificado com o commit 87afcda15 do host; versões públicas precisam de uma atualização posterior.",
+          "highlights": [
+            "Plugin de sincronização independente",
+            "Credenciais de canal separadas por cliente",
+            "Pacotes prontos para macOS, Linux e Windows"
+          ],
+          "how_to": [
+            "Instale o plugin em um host compatível",
+            "Siga as instruções do repositório para configurar a chave, ativar o plugin e reiniciar o serviço",
+            "Registre um canal por cliente. Use um proxy reverso HTTPS para acesso de outros dispositivos"
+          ],
+          "privacy": "As credenciais do canal definem o acesso de cada cliente. O serviço escuta apenas no endereço de loopback. O acesso de outros dispositivos usa um proxy reverso HTTPS configurado por você."
+        },
+        "ru": {
+          "name": "Синхронизация SyncClipboard",
+          "author": "Официальный плагин UniClipboard",
+          "summary": "Синхронизирует текст и изображения в обе стороны через клиент SyncClipboard. Требуется UniClipboard v2 с авторизацией внешних каналов.",
+          "description": "Обеспечивает синхронизацию текста и изображений для совместимых клиентов. Ограничение на элемент — 2 МиБ. Это предварительная версия. Хост должен поддерживать авторизацию и регистрацию каналов. Проверено с коммитом хоста 87afcda15; пользователям публичной сборки требуется обновление хоста.",
+          "highlights": [
+            "Независимый плагин синхронизации",
+            "Отдельные учётные данные канала для каждого клиента",
+            "Готовые пакеты для macOS, Linux и Windows"
+          ],
+          "how_to": [
+            "Установите плагин на совместимый хост",
+            "По инструкции в репозитории настройте ключ, включите плагин и перезапустите службу",
+            "Зарегистрируйте канал для клиента. Для доступа с других устройств используйте обратный прокси HTTPS"
+          ],
+          "privacy": "Учётные данные канала определяют доступ клиента. Служба слушает только локальный адрес. Доступ с других устройств обеспечивает настроенный вами обратный прокси HTTPS."
+        },
+        "de": {
+          "name": "SyncClipboard-Synchronisierung",
+          "author": "UniClipboard (offiziell)",
+          "summary": "Synchronisiert Text und Bilder in beide Richtungen über einen SyncClipboard-Client. Benötigt einen UniClipboard-v2-Host mit Freigabe externer Kanäle.",
+          "description": "Dieses Plugin synchronisiert Text und Bilder mit kompatiblen Clients. Pro Eintrag gilt eine Grenze von 2 MiB. Es handelt sich um eine Vorschauversion. Der Host muss Kanäle freigeben und registrieren können. Geprüft wurde Host-Commit 87afcda15; öffentliche Versionen benötigen ein späteres Host-Update.",
+          "highlights": [
+            "Eigenständiges Synchronisierungs-Plugin",
+            "Separate Kanalzugangsdaten für jeden Client",
+            "Fertige Pakete für macOS, Linux und Windows"
+          ],
+          "how_to": [
+            "Installieren Sie das Plugin auf einem kompatiblen Host.",
+            "Richten Sie den Schlüssel nach der Anleitung im Plugin-Repository ein, aktivieren Sie das Plugin und starten Sie den Dienst neu.",
+            "Registrieren Sie für jeden Client einen Kanal. Nutzen Sie für andere Geräte einen HTTPS-Reverse-Proxy."
+          ],
+          "privacy": "Die Kanalzugangsdaten bestimmen den Zugriff jedes Clients. Der Dienst lauscht nur auf einer Loopback-Adresse. Für den Zugriff von anderen Geräten verwenden Sie einen selbst eingerichteten HTTPS-Reverse-Proxy."
+        }
+      },
       "official": true,
       "category": "sync",
       "version": "0.1.0",
@@ -155,6 +503,93 @@
       "icon": "globe",
       "name": "WebDAV 同步",
       "author": "UniClipboard 官方",
+      "i18n": {
+        "en": {
+          "name": "WebDAV Sync",
+          "author": "UniClipboard Official",
+          "summary": "Synchronizes text and images through standard WebDAV folders such as Nutstore, Nextcloud, and AList. Compatible with SyncClipboard.",
+          "description": "Uses external channels and object storage to sync clipboard text and PNG images through a standard WebDAV folder, up to 16 MiB per item. Supports SyncClipboard v3/v2 layouts, Nutstore folder creation, persistent HTTP/2 connections, adaptive polling, rate-limit backoff, live start and stop, and multiple instances.",
+          "highlights": [
+            "Works with Nutstore, Nextcloud, AList, and SyncClipboard WebDAV folders",
+            "Two-way sync for text and PNG images, including image files",
+            "Saving settings registers the external channel immediately; six prebuilt platforms"
+          ],
+          "how_to": [
+            "Install WebDAV Sync from the Plugin Marketplace",
+            "In plugin settings, enter the WebDAV URL, username, and password",
+            "Save to enable two-way sync. No restart or manual channel setup is needed"
+          ],
+          "privacy": "Connects to your chosen WebDAV server only after the channel is enabled and configured. HTTPS is required by default (HTTP is allowed only for loopback tests). The password is stored as a write-only secret and is never logged."
+        },
+        "ja": {
+          "name": "WebDAV 同期",
+          "author": "UniClipboard 公式",
+          "summary": "Nutstore、Nextcloud、AList などの標準 WebDAV フォルダーでテキストと画像を双方向に同期します。SyncClipboard と互換です。",
+          "description": "外部チャネルとオブジェクトストレージを使用し、標準 WebDAV フォルダーでテキストと PNG 画像を同期します。1項目の上限は 16 MiB です。SyncClipboard v3/v2 の配置、Nutstore のフォルダー作成、HTTP/2 接続、適応ポーリング、レート制限時の待機、再起動なしの開始と停止、複数インスタンスに対応します。",
+          "highlights": [
+            "Nutstore、Nextcloud、AList、SyncClipboard の WebDAV フォルダーに対応",
+            "テキストと PNG 画像を双方向に同期（画像ファイルを含む）",
+            "設定を保存すると外部チャネルを自動登録。6プラットフォーム向けパッケージ"
+          ],
+          "how_to": [
+            "プラグインマーケットで「WebDAV 同期」をインストール",
+            "設定に WebDAV の URL、ユーザー名、パスワードを入力",
+            "保存すると双方向同期が開始します。再起動や手動のチャネル追加は不要です"
+          ],
+          "privacy": "チャネルの有効化と設定が完了した後にのみ、指定した WebDAV サーバーへ接続します。既定では HTTPS が必須です（HTTP はループバックのテストのみ）。パスワードは書き込み専用の秘密情報として保存し、ログには記録しません。"
+        },
+        "pt-BR": {
+          "name": "Sincronização WebDAV",
+          "author": "UniClipboard Oficial",
+          "summary": "Sincroniza texto e imagens por pastas WebDAV padrão, como Nutstore, Nextcloud e AList. Compatível com SyncClipboard.",
+          "description": "Usa canais externos e armazenamento de objetos para sincronizar texto e imagens PNG por uma pasta WebDAV padrão, até 16 MiB por item. Aceita estruturas SyncClipboard v3/v2, criação de pastas Nutstore, conexões HTTP/2 persistentes, consulta adaptativa, recuo após limite de taxa, início e parada sem reiniciar e várias instâncias.",
+          "highlights": [
+            "Compatível com pastas WebDAV de Nutstore, Nextcloud, AList e SyncClipboard",
+            "Sincronização bidirecional de texto e imagens PNG, inclusive arquivos de imagem",
+            "Salvar as configurações registra o canal externo imediatamente; pacotes para seis plataformas"
+          ],
+          "how_to": [
+            "Instale Sincronização WebDAV pelo Marketplace",
+            "Informe a URL WebDAV, o nome de usuário e a senha nas configurações",
+            "Salve para iniciar a sincronização bidirecional. Não é preciso reiniciar nem adicionar o canal manualmente"
+          ],
+          "privacy": "Conecta ao servidor WebDAV escolhido apenas depois que o canal estiver ativo e configurado. HTTPS é obrigatório por padrão (HTTP só para testes locais). A senha é armazenada como segredo somente para escrita e nunca é registrada."
+        },
+        "ru": {
+          "name": "Синхронизация WebDAV",
+          "author": "Официальный плагин UniClipboard",
+          "summary": "Синхронизирует текст и изображения через стандартные папки WebDAV, например Nutstore, Nextcloud и AList. Совместим с SyncClipboard.",
+          "description": "Использует внешние каналы и объектное хранилище для синхронизации текста и изображений PNG через стандартную папку WebDAV. Ограничение на элемент — 16 МиБ. Поддерживает структуру SyncClipboard v3/v2, создание папок Nutstore, постоянное соединение HTTP/2, адаптивный опрос, паузы при ограничении запросов, запуск и остановку без перезапуска и несколько экземпляров.",
+          "highlights": [
+            "Работает с папками WebDAV Nutstore, Nextcloud, AList и SyncClipboard",
+            "Двусторонняя синхронизация текста и изображений PNG",
+            "Автоматическая регистрация канала; пакеты для шести платформ"
+          ],
+          "how_to": [
+            "Установите Синхронизацию WebDAV в магазине плагинов",
+            "Введите адрес WebDAV, имя пользователя и пароль в настройках плагина",
+            "Сохраните настройки для запуска двусторонней синхронизации. Перезапуск и ручное добавление канала не нужны"
+          ],
+          "privacy": "Подключается к выбранному серверу WebDAV только после включения и настройки канала. По умолчанию требуется HTTPS (HTTP разрешён только для локальных тестов). Пароль хранится как секрет только для записи и не попадает в журналы."
+        },
+        "de": {
+          "name": "WebDAV-Synchronisierung",
+          "author": "UniClipboard (offiziell)",
+          "summary": "Synchronisiert Text und Bilder über Standard-WebDAV-Ordner wie Nutstore, Nextcloud und AList. Kompatibel mit SyncClipboard.",
+          "description": "Dieses Plugin nutzt externe Kanäle und Objektspeicherung, um Text und PNG-Bilder über einen Standard-WebDAV-Ordner zu synchronisieren. Pro Eintrag gilt eine Grenze von 16 MiB. Es unterstützt SyncClipboard-v3/v2-Verzeichnisstrukturen, die Ordnererstellung bei Nutstore, dauerhafte HTTP/2-Verbindungen, adaptive Abfragen, Pausen bei Ratenbegrenzung, Start und Stopp ohne Neustart sowie mehrere Instanzen.",
+          "highlights": [
+            "Funktioniert mit WebDAV-Ordnern von Nutstore, Nextcloud, AList und SyncClipboard",
+            "Synchronisiert Text und PNG-Bilder in beide Richtungen, auch Bilddateien",
+            "Speichern registriert den externen Kanal sofort; Pakete für sechs Plattformen"
+          ],
+          "how_to": [
+            "Installieren Sie WebDAV-Synchronisierung im Plugin-Marktplatz.",
+            "Geben Sie in den Plugin-Einstellungen die WebDAV-Adresse, den Benutzernamen und das Passwort ein.",
+            "Speichern Sie die Einstellungen, um die Synchronisierung zu starten. Ein Neustart oder manuelles Hinzufügen des Kanals ist nicht nötig."
+          ],
+          "privacy": "Das Plugin verbindet sich erst nach Aktivierung und Einrichtung des Kanals mit Ihrem WebDAV-Server. HTTPS ist standardmäßig Pflicht; HTTP ist nur für Loopback-Tests erlaubt. Das Passwort wird als nur schreibbares Geheimnis gespeichert und nie protokolliert."
+        }
+      },
       "official": true,
       "category": "sync",
       "version": "0.1.4",
