@@ -630,14 +630,14 @@
           "how_to": [
             "Upgrade both Desktop and the service to 2.7.0 or later before installing. The installer does not check this requirement.",
             "Enable interconnect on the phone. Install and enable Xiaomi HyperOS in Desktop and check that the HyperOS channel is enabled.",
-            "Open Plugins → Xiaomi HyperOS. Scan the sign-in code with Xiaomi Account and approve on the phone. Check the connection separately."
+            "Open Plugins → Xiaomi HyperOS. Choose QR sign-in for a new profile or sign in again to replace a saved identity. Scan and approve on the phone. Select Continue if shown. Check the connection separately."
           ],
           "privacy": "Sign-in uses Xiaomi account servers in mainland China. Keep the QR code private and protect the identity file stored locally. Clipboard data travels over the LAN."
         }
       },
       "official": false,
       "category": "sync",
-      "version": "0.1.31",
+      "version": "0.1.32",
       "summary": "UniClipboard 桌面端和服务均需 2.7.0 或更高版本。与一台小米 HyperOS 手机双向同步短文本和图片。",
       "description": "此实验性插件独立于小米。支持最多 3,072 字节的 UTF-8 文本和 PNG 或 JPEG 图片。不支持传输文件或文件夹。",
       "highlights": [
@@ -646,12 +646,12 @@
       "how_to": [
         "安装前，将桌面端和服务都升级到 2.7.0 或更高版本。安装程序不会检查此要求。",
         "在手机上开启互联互通。在桌面端安装并启用 Xiaomi HyperOS。确认已启用 HyperOS 渠道。",
-        "打开「插件 → Xiaomi HyperOS」。选择「小米手机扫码登录」。使用小米账号扫码，在手机上确认登录。单独检查连接状态。"
+        "打开「插件 → Xiaomi HyperOS」。首次登录选择「小米手机扫码登录」。已有登录身份时选择「重新扫码登录」。用手机扫码并确认。如有「继续」按钮，点击它完成登录。请单独检查连接状态。"
       ],
       "privacy": "登录时会访问中国大陆的小米账号服务器。请勿分享二维码。请妥善保管本地身份文件。剪贴板内容通过局域网传输。",
       "zero_config": false,
       "repository": "https://github.com/mkdir700/unic-plugin-xiaomi",
-      "ref": "e3dacec23cda75979ec056e014aaeeb4ef5af175",
+      "ref": "52ec885fae910b376b2be0d6d3ef0905ae7895bb",
       "build_fallback": false,
       "capabilities": [
         "sync_backend",
