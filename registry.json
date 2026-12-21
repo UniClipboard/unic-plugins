@@ -637,7 +637,7 @@
       },
       "official": false,
       "category": "sync",
-      "version": "0.1.30",
+      "version": "0.1.31",
       "summary": "UniClipboard 桌面端和服务均需 2.7.0 或更高版本。与一台小米 HyperOS 手机双向同步短文本和图片。",
       "description": "此实验性插件独立于小米。支持最多 3,072 字节的 UTF-8 文本和 PNG 或 JPEG 图片。不支持传输文件或文件夹。",
       "highlights": [
@@ -651,7 +651,7 @@
       "privacy": "登录时会访问中国大陆的小米账号服务器。请勿分享二维码。请妥善保管本地身份文件。剪贴板内容通过局域网传输。",
       "zero_config": false,
       "repository": "https://github.com/mkdir700/unic-plugin-xiaomi",
-      "ref": "21b291723d3bcaeb2990b6c2ed2655ea950a6221",
+      "ref": "e3dacec23cda75979ec056e014aaeeb4ef5af175",
       "build_fallback": false,
       "capabilities": [
         "sync_backend",
